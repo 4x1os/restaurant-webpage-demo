@@ -116,3 +116,33 @@ button:hover{
 .sidebar .deals{
     flex-grow: 1;
 }
+
+.menupage{
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+}
+
+.mains, .drinks{
+    background-color: lightgray;
+    padding: 32px;
+    border-radius: 16px;
+    margin: 8px;
+}
+
+.mains h1, .drinks h1{
+    text-align: center;
+}
+
+.mains .container, .drinks .container{
+    padding: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    justify-content: center;
+    column-gap: 8px;
+}
+
+.contact{
+    padding: 32px
+}
